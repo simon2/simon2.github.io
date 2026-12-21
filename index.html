@@ -1,461 +1,238 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Zhengyang Bai">
-  <title>Zhengyang Bai -- Homepage</title>
-  <link href="./css/bootstrap.min.css" rel="stylesheet">
-
-  <style>
-    .bd-placeholder-img {
-      font-size: 1.125rem;
-      text-anchor: middle;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      user-select: none;
-    }
-
-    @media (min-width: 768px) {
-      .bd-placeholder-img-lg {
-        font-size: 3.5rem;
-      }
-    }
-
-    .b-example-divider {
-      height: 3rem;
-      background-color: rgba(0, 0, 0, .1);
-      border: solid rgba(0, 0, 0, .15);
-      border-width: 1px 0;
-      box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
-    }
-
-    .b-example-vr {
-      flex-shrink: 0;
-      width: 1.5rem;
-      height: 100vh;
-    }
-
-    .bi {
-      vertical-align: -.125em;
-      fill: currentColor;
-    }
-  </style>
-
-  <!-- Custom styles for this template -->
-  <link href="css/blog.css" rel="stylesheet">
-  <link href="css/mystyle.css" rel="stylesheet">
-  <link href="css/timeline.css" rel="stylesheet">
-
+  <title>Zhengyang Bai</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
-<body>
-
-  <div class="container">
-    <header class="blog-header lh-1 py-3">
-      <div class="row flex-nowrap justify-content-between align-items-center">
-        <div class="col-12 text-center">
-          <img src="img/signature.png" height="60px" />
-        </div>
-      </div>
-    </header>
+<body id="top">
+<header>
+  <div class="wrap bar home-bar">
+    <nav aria-label="Main">
+      <a href="#top" aria-current="page">About</a>
+      <a href="publications.html" >Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#funding">Funding</a>
+    </nav>
+    <a class="contact" aria-label="Contact" href="#contact"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span>Contact</span></a>
   </div>
-
-  <main class="container">
-
-    <div class="row mb-2">
-      <div class="col-md-12">
-        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
-          <div class="col-auto d-none d-lg-block">
-            <img src="img/selfie2.jpg" class="bd-placeholder-img" width="250" height="250" />
-          </div>
-          <div class="col p-4 d-flex flex-column position-static">
-            <strong class="d-inline-block mb-2 text-success">Postdoctoral Researcher at RIKEN</strong>
-            <h3 class="mb-0"><span style="font-size: medium;">Dr.</span> Zhengyang Bai</h3>
-            <div class="mb-1 text-muted">
-              ・High Performance Artificial Intelligence Systems Research Team</br>
-              ・Learning Optimization Platform Development Unit, AI for Science Platform Division</br>
-              RIKEN Center for Computational Science
-            </div>
-            <p class="mb-auto">
-              Research interests: <i>High Performance Computing</i>, <i>Artificial Intelligence</i> and <i>Programming
-                Languages</i>.
-            </p>
-            <p class="mb-auto">
-              Current focus: <i>Acceleration using Ray Tracing (RT) cores</i>.
-            </p>
-          </div>
-
-        </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap intro">
+      <div>
+        <div class="role">Postdoctoral Researcher at RIKEN</div>
+        <h1><img src="img/signature.svg" alt="Zhengyang Bai"></h1>
+        <p>I’m a postdoctoral researcher at the RIKEN Center for Computational Science in Tokyo. My research spans high-performance computing, artificial intelligence, and programming languages.</p>
+        <p>I currently focus on accelerating computation with <strong>ray tracing (RT) cores</strong>.</p>
+        <div class="social"><a href="https://scholar.google.com/citations?hl=en&user=J8nrlAIAAAAJ">Google Scholar ↗</a>
+<a href="https://github.com/simon2">GitHub ↗</a>
+<a href="https://orcid.org/0000-0002-0124-2111">ORCID ↗</a>
+<a href="https://researchmap.jp/zhengyang_bai?lang=en">researchmap ↗</a>
+<a href="https://www.linkedin.com/in/zhengyang-bai-2542bb161">LinkedIn ↗</a></div>
       </div>
+      <img class="portrait" src="img/selfie2.jpg" alt="Dr. Zhengyang Bai presenting a research poster">
     </div>
+  </div>
+  <div class="wrap columns">
+  <div>
+<section id="papers"><h2>Selected Publications <a href="publications.html">View all →</a></h2>
+<article class="paper">
+  <div class="meta"><span>SC</span> 2026</div>
+  <h3><a href="https://www.computer.org/csdl/proceedings-article/sc/2026/478900b136/2lkuAcWKmZO">Robust Score-Bounded Search for Multi-Hit Carcinogenic Gene Combination Identification</a></h3>
+  <p><u>Zhengyang Bai</u>, Emil Vatai, Ritvik Prabhu, Bernard Moussad, Chen Zhuang, Wu-chun Feng, Mohamed Wahib</p>
+  <details><summary>Publication details</summary><i>The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC26)</i>, pp. 1149–1161, Nov 2026.
+        </details>
+</article>
+<article class="paper">
+  <div class="meta"><span>VLDB</span> 2026</div>
+  <h3><a href="https://dl.acm.org/doi/abs/10.14778/3819518.3819527">RT-RkNN: Reverse k Nearest Neighbor Queries as a Graphics Ray Casting Problem</a></h3>
+  <p><u>Zhengyang Bai</u>, Peng Chen, Mohamed Wahib</p>
+  <details><summary>Publication details</summary><i>Proceedings of the VLDB Endowment</i>, Vol. 19(9), pp. 1963–1976, Sep 2026.
+        </details>
+</article>
+<article class="paper">
+  <div class="meta"><span>CANDARW</span> 2022</div>
+  <h3><a href="https://ieeexplore.ieee.org/abstract/document/10062615">Construction of Hierarchical Matrix on Distributed Memory Systems using a Task Parallel
+                    Language</a></h3>
+  <p><u>Zhengyang Bai</u>, Tasuku Hiraishi, Akihiro Ida, Masaguri Yasugi, Keiichiro
+                  Fukazawa</p>
+  <details><summary>Publication details</summary><i>2022 The Tenth International Symposium on Computing and Networking Workshops (CANDARW)</i>, pp. 48–54, Nov 2022.
+        </details>
+</article>
+<article class="paper">
+  <div class="meta"><span>JIP</span> 2022</div>
+  <h3><a href="https://www.jstage.jst.go.jp/article/ipsjjip/30/0/30_742/_article/-char/en">Parallelization of Matrix Partitioning in Hierarchical Matrix Construction on Distributed Memory
+                    Systems</a></h3>
+  <p><u>Zhengyang Bai</u>, Tasuku Hiraishi, Akihiro Ida, Masahiro Yasugi</p>
+  <details><summary>Publication details</summary><i>Journal of Information Processing</i>, Vol. 30, pp. 742–754, Oct 2022.
+        </details>
+</article>
+<article class="paper">
+  <div class="meta"><span>JIP</span> 2019</div>
+  <h3><a href="https://www.jstage.jst.go.jp/article/ipsjjip/27/0/27_840/_article/-char/en">Parallelization of Matrix Partitioning in Construction of Hierarchical Matrices using Task Parallel
+                    Languages</a></h3>
+  <p><u>Zhengyang Bai</u>, Tasuku Hiraishi, Hiroshi Nakashima, Akihiro Ida, Masahiro
+                  Yasugi</p>
+  <details><summary>Publication details</summary><i>Journal of Information Processing</i>, Vol. 27, pp. 840–851, Nov 2019.
+        </details>
+</article>
 
-    <div class="row g-5">
-      <div class="col-md-8">
-        <div id="bio-content">
-          <h3 class="pb-4 mb-4 fst-italic border-bottom">
-            Work Experience
-          </h3>
+</section>
+<section id="funding"><h2>Research Funding</h2>
+  <ul>
+    <li>
+      <b>RIKEN Incentive Research Projects</b> <br />
+      <i>RIKEN</i>, Principal Investigator, Apr 2026 – Mar 2028. <br />
+      Project Name: Graphical Ray Casting Representation for Bayesian Networks Inference
+    </li>
+    <li>
+      <b>RIKEN Collaboration Seed Fund</b> <br />
+      <i>RIKEN</i>, Collaborator, Apr 2026 – Mar 2027. <br />
+      Project Name: High-Performance Tensor Learning: Efficient Decomposition via Hardware-Algorithm Co-Design
+    </li>
+    <li>
+      <b>Grants-in-Aid for Scientific Research (KAKENHI): Grant-in-Aid for Early-Career Scientists
+        (WAKATE)</b> <br />
+      <i>Japan Society for the Promotion of Science</i>, Principal Investigator, Apr 2024 – Mar 2026. <br />
+      Project Name: Leveraging Ray Casting for Task Splitting over Processing Elements <br />
+      Grant Number: 24K20782
+    </li>
+    <li>
+      <b>SPRING: Support for Pioneering Research Initiated by the Next Generation</b> <br />
+      <i>Japan Science and Technology Agency</i>, Principal Investigator, Dec 2021 – Mar 2022. <br />
+      Project Name: Data Locality-Aware Dynamic Load Balancing and Its Application to Large-Scale
+      Parallelization of Hierarchical Matrix Computations. (in Japanese)<br />
+      Grant Number: JPMJSP2110
+    </li>
+    <li>
+      <b>Daxia Undergraduate Research Fund</b> <br />
+      <i>East China Normal University</i>, Member, Dec 2013 – Nov 2014. <br />
+      Project Name: Android Software for Chinese Foreign Exchange Market and Feasibility Analysis of Its
+      Arbitrage Opportunities. (in Chinese)
+    </li>
+  </ul>
+</section>
+<section id="activities"><h2>Academic Activities</h2>
+<details><summary>Conference Committee Experience</summary>
+    <ul>
+      <li>
+        <b>Program Committee Member</b>, <i>International Workshop on GPU Computing and AI (GCA)</i>, 2025 – 2026.
+      </li>
+      <li>
+        <b>Technical Program Committee Member</b>, <i>IEEE International Symposium on Parallel and Distributed Computing (ISPDC)</i>, 2026.
+      </li>
+      <li>
+        <b>Session Chair</b>, <i>The SupercomputingAsia (SCA) / The International Conference on High Performance Computing in Asia-Pacific Region (HPCAsia)</i>, 2026.
+      </li>
+      <li>
+        <b>Poster Chair</b>, <i>R-CCS International Symposium</i>, 2024.
+      </li>
+      <li>
+        <b>Sub-reviewer</b>, <i>International Conference on Database and Expert Systems Applications (DEXA)</i>, 2023.
+      </li>
+    </ul>
+  </details><details><summary>Peer Review Service</summary>
+    <ul>
+      <li>
+        <b>Transactions on Mathematical Software</b>, 2026.
+      </li>
+      <li>
+        <b>Journal of Electronic Imaging</b>, 2026.
+      </li>
+      <li>
+        <b>Expert Systems With Applications</b>, 2026.
+      </li>
+      <li>
+        <b>The Journal of Supercomputing</b>, 2025.
+      </li>
+      <li>
+        <b>IEICE Transactions on Information and Systems</b>, 2025.
+      </li>
+      <li>
+        <b>Journal of Geovisualization and Spatial Analysis</b>, 2025.
+      </li>
+    </ul>
+  </details><details><summary>Other Activities</summary>
+    <ul>
+      <li>
+        <b>Team Leader</b>, <i>ACM SIGSPATIAL Cup 2025</i>, May – Sep 2025.
+      </li>
+      <li>
+        <b>Coach</b>, <i>2024 APAC HPC-AI Competition</i>, Jun – Nov 2024.
+      </li>
+      <li>
+        <b>Staff</b>, <i>RIKEN Open Day</i>, Nov 2023.
+      </li>
+      <li>
+        <b>Student Staff</b>, <i>The 48th International Conference on Parallel Processing (ICPP2019)</i>, Aug 2019.
+      </li>
+      <li>
+        <b>Student</b>, <i>International HPC Summer School (IHPCSS) 2019</i>, Jul 2019.
+      </li>
+      <li>
+        <b>Student</b>, <i>The 3rd RIKEN R-CCS HPC Youth Workshop</i>, Feb 2019.
+      </li>
+      <li>
+        <b>Student Staff</b>, <i>The 20th Programming and Programming Language Workshop (PPL2018)</i>, Mar 2018.
+      </li>
+    </ul>
+  </details>
+</section>
+</div>
+  <aside>
+<section id="experience"><h2>Experience</h2>
+<article class="job"><img src="img/riken_logo.jpg" alt=""><div><h3>Postdoctoral Researcher · RIKEN</h3><small>Contract, May 2023 – Present, Tokyo</small>
+      <p>RIKEN Center for Computational Science</p>
+      <p>High Performance Artificial Intelligence Systems Research Team</p>
+      <p>Learning Optimization Platform Development Unit, AI for Science Platform Division</p>
+    </div></article>
+<article class="job"><img src="img/fujitsu_logo.jpg" alt=""><div><h3>System Engineer · Fujitsu Marketing Ltd.</h3><small>Contract, Oct 2015 – Mar 2016, Tokyo</small>
+    </div></article>
 
-          <article class="blog-post my-last-artical">
-            <div class="row">
-              <div class="col-md-1">
-                <img src="img/riken_logo.jpg" height="50" />
-              </div>
-              <div class="col-md-11">
-                <h5 class="blog-post-title mb-1">Postdoctoral Researcher @ RIKEN</h5>
-                <p class="text-muted my-date">Contract, May 2023 -- Present, Tokyo. </p>
-                <p class="my-sv">RIKEN Center for Computational Science</p>
-                <p class="my-sv">・High Performance Artificial Intelligence Systems Research Team</p>
-                <p class="my-sv">・Learning Optimization Platform Development Unit, AI for Science Platform Division</p>
-              </div>
-            </div>
+</section>
+<section id="education"><h2>Education</h2>
+<article class="job"><img src="img/ku_logo.jpg" alt=""><div><h3>Master &amp; Doctor of Informatics, Kyoto University</h3><small>Apr 2019 – Mar 2023, Kyoto</small>
+      <p>Department of System Science, Graduate School of Informatics</p>
+      <p>Supercomputing Laboratory (Nakashima & Fukazawa Lab.)</p>
+      <p>Dissertation: Research on Parallel Hierarchical Matrix Construction. 
+        <a href="https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/283863">link</a></p>
+    </div></article>
+<article class="job"><img src="img/ecnu_logo.jpg" alt=""><div><h3>Bachelor of Engineering, East China Normal University</h3><small>Sep 2011 – Jun 2015, Shanghai</small>
+      <p>Software Engineering Institute</p>
+    </div></article>
 
-            <div class="row">
-              <div class="col-md-1">
-                <img src="img/fujitsu_logo.jpg" height="50" />
-              </div>
-              <div class="col-md-11">
-                <h5 class="blog-post-title mb-1">System Engineer @ Fujitsu Marketing Ltd.</h5>
-                <p class="text-muted my-date">Contract, Oct 2015 -- Mar 2016, Tokyo. </p>
-              </div>
-            </div>
+</section>
+<section id="awards"><h2>Awards</h2>
 
-          </article>
+  <ul>
+    <li>
+      <b>Best Poster Award</b>, 
+      <i>The 48th International Conference on Parallel Processing (ICPP2019)</i>, Aug 2019. <br />
+    </li>
+    <li>
+      <b>Outstanding Research Award</b>, 
+      <i>Cross-disciplinary Workshop on Computing Systems, Infrastructures, and Programming (xSIG2019)</i>, May 2019. <br />
+    </li>
+  </ul>
 
-          <h3 class="pb-4 mb-4 fst-italic border-bottom">
-            Education
-          </h3>
-
-          <article class="blog-post my-article">
-            <div class="row">
-              <div class="col-md-1">
-                <img src="img/ku_logo.jpg" height="50" />
-              </div>
-              <div class="col-md-11">
-                <h5 class="blog-post-title mb-1">Master & Doctor of Informatics, Kyoto University</h5>
-                <p class="text-muted my-date">Apr 2019 -- Mar 2023, Kyoto. </p>
-                <p class="my-sv">Department: Department of System Science, Graduate School of Informatics</p>
-                <p class="my-sv">Laboratory: Supercomputing Laboratory (Nakashima & Fukazawa Lab.)</p>
-                <p class="my-sv">Dissertation: Research on Parallel Hierarchical Matrix Construction. 
-                  <a href="https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/283863">link</a></p>
-              </div>
-            </div>
-
-
-            <div class="row">
-              <div class="col-md-1">
-                <img src="img/ecnu_logo.jpg" height="50" />
-              </div>
-              <div class="col-md-11">
-                <h5 class="blog-post-title mb-1">Bachelor of Engineering, East China Normal University</h5>
-                <p class="text-muted my-date">Sep 2011 -- Jun 2015, Shanghai. </p>
-                <p class="my-sv">Department: Software Engineering Institute</p>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div id="honor-content">
-          <h3 class="pb-4 mb-4 fst-italic border-bottom">
-            Awards
-          </h3>
-
-          <article class="blog-post">
-            <ul class="my-list">
-              <li>
-                <b>Best Poster Award</b>, 
-                <i>The 48th International Conference on Parallel Processing (ICPP2019)</i>, Aug 2019. <br />
-              </li>
-              <li>
-                <b>Outstanding Research Award</b>, 
-                <i>Cross-disciplinary Workshop on Computing Systems, Infrastructures, and Programming (xSIG2019)</i>, May 2019. <br />
-              </li>
-            </ul>
-          </article>
-        </div>
-
-        <div id="publication-content">
-          <h3 class="pb-4 mb-4 fst-italic border-bottom">
-            Publications
-          </h3>
-
-          <article class="blog-post">
-            <ul class="my-list">
-              <li>
-                <p class="my-paper">
-                  <b>Robust Score-Bounded Search for Multi-Hit Carcinogenic Gene Combination Identification</b>,
-                  <u>Zhengyang Bai</u>, Emil Vatai, Ritvik Prabhu, Bernard Moussad, Chen Zhuang, Wu-chun Feng, Mohamed Wahib,
-                  <i>The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC26)</i>, pp. 1149--1161, Nov 2026.
-                  <a href="https://www.computer.org/csdl/proceedings-article/sc/2026/478900b136/2lkuAcWKmZO">link</a>
-                </p>
-              </li>
-              <li>
-                <p class="my-paper">
-                  <b>RT-RkNN: Reverse k Nearest Neighbor Queries as a Graphics Ray Casting Problem</b>,
-                  <u>Zhengyang Bai</u>, Peng Chen, Mohamed Wahib,
-                  <i>Proceedings of the VLDB Endowment</i>, Vol. 19(9), pp. 1963--1976, Sep 2026.
-                  <a href="https://dl.acm.org/doi/abs/10.14778/3819518.3819527">link</a>
-                </p>
-              </li>
-              <li>
-                <p class="my-paper">
-                  <b>Construction of Hierarchical Matrix on Distributed Memory Systems using a Task Parallel
-                    Language</b>, <u>Zhengyang Bai</u>, Tasuku Hiraishi, Akihiro Ida, Masaguri Yasugi, Keiichiro
-                  Fukazawa,
-                  <i>2022 The Tenth International Symposium on Computing and Networking Workshops (CANDARW)</i>, pp. 48--54, Nov 2022.
-                  <a href="https://ieeexplore.ieee.org/abstract/document/10062615">link</a>
-                </p>
-              </li>
-              <li>
-                <p class="my-paper">
-                  <b>Parallelization of Matrix Partitioning in Hierarchical Matrix Construction on Distributed Memory
-                    Systems</b>, <u>Zhengyang Bai</u>, Tasuku Hiraishi, Akihiro Ida, Masahiro Yasugi,
-                  <i>Journal of Information Processing</i>, Vol. 30, pp. 742--754, Oct 2022.
-                  <a href="https://www.jstage.jst.go.jp/article/ipsjjip/30/0/30_742/_article/-char/en">link</a>
-                </p>
-              </li>
-              <li>
-                <p class="my-paper">
-                  <b>Parallelization of Matrix Partitioning in Construction of Hierarchical Matrices using Task Parallel
-                    Languages</b>, <u>Zhengyang Bai</u>, Tasuku Hiraishi, Hiroshi Nakashima, Akihiro Ida, Masahiro
-                  Yasugi,
-                  <i>Journal of Information Processing</i>, Vol. 27, pp. 840--851, Nov 2019.
-                  <a href="https://www.jstage.jst.go.jp/article/ipsjjip/27/0/27_840/_article/-char/en">link</a>
-                </p>
-              </li>
-            </ul>
-            <p class="mt-3"><a href="publications.html">Full publication list &rarr;</a></p>
-          </article>
-        </div>
-
-        <div id="award-content">
-          <h3 class="pb-4 mb-4 fst-italic border-bottom">
-            Research Funds
-          </h3>
-
-          <article class="blog-post">
-            <h5 class="blog-post-title mb-1">National Grants</h5>
-            <ul class="my-list">
-              <li>
-                <b>Grants-in-Aid for Scientific Research (KAKENHI): Grant-in-Aid for Early-Career Scientists
-                  (WAKATE)</b> <br />
-                <i>Japan Society for the Promotion of Science</i>, Principal Investigator, Apr 2024 -- Mar 2026. <br />
-                Project Name: Leveraging Ray Casting for Task Splitting over Processing Elements <br />
-                Grant Number: 24K20782
-              </li>
-              <li>
-                <b>SPRING: Support for Pioneering Research Initiated by the Next Generation</b> <br />
-                <i>Japan Science and Technology Agency</i>, Principal Investigator, Dec 2021 -- Mar 2022. <br />
-                Project Name: Data Locality-Aware Dynamic Load Balancing and Its Application to Large-Scale
-                Parallelization of Hierarchical Matrix Computations. (in Japanese)<br />
-                Grant Number: JPMJSP2110
-              </li>
-            </ul>
-          </article>
-
-          <article class="blog-post">
-            <h5 class="blog-post-title mb-1">Institute Funding</h5>
-            <ul class="my-list">
-              <li>
-                <b>RIKEN Insentive Research Projects</b> <br />
-                <i>RIKEN</i>, Principal Investigator, Apr 2026 -- Mar 2027. <br />
-                Project Name: Graphical Ray Casting Representation for Bayesian Networks Inference
-              </li>
-              <li>
-                <b>RIKEN Collaboration Seed Fund</b> <br />
-                <i>RIKEN</i>, Collaborator, Apr 2026 -- Mar 2027. <br />
-                Project Name: High-Performance Tensor Learning: Efficient Decomposition via Hardware-Algorithm Co-Design
-              </li>
-              <li>
-                <b>Daxia Undergraduate Research Fund</b> <br />
-                <i>East China Normal University</i>, Member, Dec 2013 -- Nov 2014. <br />
-                Project Name: Android Software for Chinese Foreign Exchange Market and Feasibility Analysis of Its
-                Arbitrage Opportunities. (in Chinese)
-              </li>
-            </ul>
-          </article>
-        </div>
-
-        <div id="activity-content">
-          <details class="my-more">
-            <summary><span class="more">Show more &#9662;</span><span class="less">Show less &#9652;</span></summary>
-            <h3 class="pb-4 mb-4 fst-italic border-bottom">
-              Academic Activities
-            </h3>
-            <article class="blog-post">
-              <h5 class="blog-post-title mb-1">Conference Committee Experience</h5>
-              <ul class="my-list">
-                <li>
-                  <b>Program Committee Member</b>, <i>International Workshop on GPU Computing and AI (GCA)</i>, 2025 -- 2026.
-                </li>
-                <li>
-                  <b>Technical Program Committee Member</b>, <i>IEEE International Symposium on Parallel and Distributed Computing (ISPDC)</i>, 2026.
-                </li>
-                <li>
-                  <b>Session Chair</b>, <i>The SupercomputingAsia (SCA) / The International Conference on High Performance Computing in Asia-Pacific Region (HPCAsia)</i>, 2026.
-                </li>
-                <li>
-                  <b>Poster Chair</b>, <i>R-CCS International Symposium</i>, 2024.
-                </li>
-                <li>
-                  <b>Sub-reviewer</b>, <i>International Conference on Database and Expert Systems Applications (DEXA)</i>, 2023.
-                </li>
-              </ul>
-            </article>
-
-            <article class="blog-post">
-              <h5 class="blog-post-title mb-1">Peer Review Service</h5>
-              <ul class="my-list">
-                <li>
-                  <b>Transactions on Mathematical Software</b>, 2026.
-                </li>
-                <li>
-                  <b>Journal of Electronic Imaging</b>, 2026.
-                </li>
-                <li>
-                  <b>Expert Systems With Applications</b>, 2026.
-                </li>
-                <li>
-                  <b>The Journal of Supercomputing</b>, 2025.
-                </li>
-                <li>
-                  <b>IEICE Transactions on Information and Systems</b>, 2025.
-                </li>
-                <li>
-                  <b>Journal of Geovisualization and Spatial Analysis</b>, 2025.
-                </li>
-              </ul>
-            </article>
-
-            <article class="blog-post">
-              <h5 class="blog-post-title mb-1">Other Activities</h5>
-              <ul class="my-list">
-                <li>
-                  <b>Team Leader</b>, <i>ACM SIGSPATIAL Cup 2025</i>, May -- Sep 2025.
-                </li>
-                <li>
-                  <b>Coach</b>, <i>2024 APAC HPC-AI Competition</i>, Jun -- Nov 2024.
-                </li>
-                <li>
-                  <b>Staff</b>, <i>RIKEN Open Day</i>, Nov 2023.
-                </li>
-                <li>
-                  <b>Student Staff</b>, <i>The 48th International Conference on Parallel Processing (ICPP2019)</i>, Aug 2019.
-                </li>
-                <li>
-                  <b>Student</b>, <i>International HPC Summer School (IHPCSS) 2019</i>, Jul 2019.
-                </li>
-                <li>
-                  <b>Student</b>, <i>The 3rd RIKEN R-CCS HPC Youth Workshop</i>, Feb 2019.
-                </li>
-                <li>
-                  <b>Student Staff</b>, <i>The 20th Programming and Programming Language Workshop (PPL2018)</i>, Mar 2018.
-                </li>
-              </ul>
-            </article>
-          </details>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="position-sticky" style="top: 2rem;">
-          <div class="p-4 mb-3 bg-light rounded">
-            <h4 class="fst-italic">Details</h4>
-            <p class="mb-0">
-              <b>Address:</b> Nihobashi 1-chome Mitsui Building, 15th floor, 1-4-1 Nihonbashi, Chuo-ku, Tokyo 103-0027,
-              Japan.
-            </p>
-            <p class="mb-0">
-              <b>Email:</b> zhengyang.bai@riken.jp
-            </p>
-            <p>
-              <b>Tel:</b> +81-50-3495-0238
-            </p>
-          </div>
-
-          <div class="p-4">
-            <h4 class="fst-italic" style="margin-bottom: 0.5em;">Skills</h4>
-            <!-- HPC Skills -->
-            <span class="my-skill bg-primary text-white">C</span>
-            <span class="my-skill bg-primary text-white">C++</span>
-            <span class="my-skill bg-primary text-white">OpenMP</span>
-            <span class="my-skill bg-primary text-white">MPI</span>
-            <span class="my-skill bg-primary text-white">OptiX</span>
-            <span class="my-skill bg-primary text-white">CUDA</span>
-            <span class="my-skill bg-primary text-white">Tascell</span>
-            <span class="my-skill bg-primary text-white">Cilk Plus</span>
-            <span class="my-skill bg-primary text-white">Fortran</span>
-            <span class="my-skill bg-primary text-white">OpenACC</span>
-            <!-- common skills -->
-            <span class="my-skill bg-info text-white">linux</span>
-            <span class="my-skill bg-info text-white">git</span>
-            <!-- Data Skills -->
-            <span class="my-skill bg-success text-white">Python</span>
-            <span class="my-skill bg-success text-white">Jupyter</span>
-            <span class="my-skill bg-success text-white">R</span>
-            <span class="my-skill bg-success text-white">VBA</span>
-            <span class="my-skill bg-success text-white">SQL</span>
-            <!-- App Skills -->
-            <span class="my-skill bg-secondary text-white">Java</span>
-            <span class="my-skill bg-secondary text-white">Javascript</span>
-            <span class="my-skill bg-secondary text-white">Matlab</span>
-            <span class="my-skill bg-secondary text-white">Visual Basic</span>
-          </div>
-
-          <div class="p-4">
-            <h4 class="fst-italic">Languages</h4>
-
-            <h6 class="col-md-2">English</h6>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
-                style="width: 80%;">
-                <span class="sr-only"></span>
-              </div>
-            </div>
-
-            <h6 class="col-md-2" style="margin-top: 0.5em;">Japanese</h6>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
-                style="width: 90%;">
-                <span class="sr-only"></span>
-              </div>
-            </div>
-
-            <h6 class="col-md-2" style="margin-top: 0.5em;">Chinese</h6>
-            <div class="progress">
-              <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
-                style="width: 100%;">
-                <span class="sr-only"></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="p-4">
-            <h4 class="fst-italic">Elsewhere</h4>
-            <ol class="list-unstyled">
-              <li><a href="https://github.com/simon2">GitHub</a></li>
-              <li><a href="https://scholar.google.com/citations?hl=en&user=J8nrlAIAAAAJ">Google Scholar</a></li>
-              <li><a href="https://orcid.org/0000-0002-0124-2111">ORCID</a></li>
-              <li><a href="https://researchmap.jp/zhengyang_bai?lang=en">researchmap</a></li>
-              <li><a href="https://www.linkedin.com/in/zhengyang-bai-2542bb161">Linkedin</a></li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="blog-footer">
-    <p>This homepage is modified from Blog template built for <a href="https://getbootstrap.com/">Bootstrap</a> by <a
-        href="https://twitter.com/mdo">@mdo</a>.</p>
-    <p>
-      <a href="index.html#">Back to top</a>
-    </p>
-  </footer>
-
+</section>
+<section id="skills"><h2>Skills</h2>
+<span>C</span> <span>C++</span> <span>OpenMP</span> <span>MPI</span> <span>OptiX</span> <span>CUDA</span> <span>Tascell</span> <span>Cilk Plus</span> <span>Fortran</span> <span>OpenACC</span> <span>linux</span> <span>git</span> <span>Python</span> <span>Jupyter</span> <span>R</span> <span>VBA</span> <span>SQL</span> <span>Java</span> <span>Javascript</span> <span>Matlab</span> <span>Visual Basic</span>
+</section>
+<section id="languages"><h2>Languages</h2>
+<label>English<meter min="0" max="100" value="80">80%</meter></label><label>Japanese<meter min="0" max="100" value="90">90%</meter></label><label>Chinese<meter min="0" max="100" value="100">100%</meter></label>
+</section>
+<section id="contact"><h2>Contact</h2>
+<p><a href="mailto:zhengyang.bai@riken.jp">zhengyang.bai@riken.jp</a><br>
+<a href="tel:+815034950238">+81-50-3495-0238</a></p>
+<p>Nihonbashi 1-chome Mitsui Building, 15th floor, 1-4-1 Nihonbashi, Chuo-ku, Tokyo 103-0027, Japan</p>
+</section>
+  </aside>
+  </div>
+</main>
+<footer class="wrap"><span>Zhengyang Bai</span><a href="#top">Back to top ↑</a></footer>
 </body>
-
 </html>

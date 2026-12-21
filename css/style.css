@@ -1,0 +1,116 @@
+:root {
+  --ink: #142e32;
+  --accent: #006d66;
+  --line: #d8e2df;
+  --muted: #536467;
+  --display: Georgia, 'Times New Roman', serif;
+  scroll-padding-top: 28px;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: var(--muted); font: 16px/1.65 system-ui, sans-serif; }
+.wrap { width: min(1140px, 88%); margin: auto }
+a { color: var(--accent); text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: 4px }
+.bar, nav, .contact, .social, h2, footer, label { display: flex; align-items: center }
+.bar { height: 86px; gap: 40px; font-size: 15px; font-weight: 550 }
+.bar img { display: block; width: 166px }
+.home-bar nav { margin: 0 auto 0 0 }
+nav { margin-left: auto; gap: 34px }
+nav a { color: var(--ink) }
+nav a[aria-current] { color: var(--accent); box-shadow: 0 2px var(--accent) }
+.contact { gap: 9px; background: var(--accent); color: white; padding: 9px 19px; border-radius: 7px }
+.contact:hover { background: var(--ink); text-decoration: none }
+.hero {
+  background: url(../img/wave.svg) right center / max(59%, 650px) 100% no-repeat,
+    linear-gradient(105deg,#f7faf7 28%,#e3f3ee);
+  border-block: 1px solid var(--line);
+}
+.intro { display: grid; grid-template-columns: 57% 1fr; gap: 4%; align-items: center; padding-block: 68px; font-size: 18px; color: #364d50 }
+.role { font: bold 13px/1.6 system-ui; letter-spacing: .13em; text-transform: uppercase; color: var(--accent) }
+.role::before { content: ""; display: inline-block; width: 28px; height: 2px; background: currentColor; vertical-align: middle; margin-right: 13px }
+h1,h2,h3,strong,b,u { color: var(--ink) }
+.intro h1 { margin: 18px 0 22px }
+.intro h1 img { display: block; width: min(100%, 395px) }
+p { margin: 10px 0 }
+.portrait { width: min(80%,315px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 8px solid white; justify-self: center; box-shadow: 0 15px 40px #184f4821 }
+.social { flex-wrap: wrap; gap: 10px 24px; font-size: 15px; font-weight: 600; margin-top: 28px }
+.columns { display: grid; grid-template-columns: 1.65fr 1fr; gap: 7%; padding-block: 54px }
+section + section { margin-top: 48px }
+h2 { justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 15px; margin: 0 0 24px; font: 400 34px/1.18 var(--display); letter-spacing: -.035em }
+h2 a { font: 600 15px system-ui; letter-spacing: normal; white-space: nowrap }
+h3 { font-size: 18px; line-height: 1.4; margin: 0 0 5px; letter-spacing: -.02em }
+.paper + .paper, li + li { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 22px }
+.meta { font-size: 14px; font-weight: 550 }
+.meta span, #skills span, .archive span { display: inline-block; background: #e3f3ef; color: var(--accent); border-radius: 5px; padding: 2px 9px; margin: 0 6px 8px 0; font-size: 13px; font-weight: 650 }
+.paper h3, .archive b { font-size: 17px }
+.paper h3 a { display: flex; gap: 20px; color: inherit }
+.paper h3 a::after { content: "↗"; color: var(--accent); margin-left: auto; font-weight: 400 }
+.paper p, .job, aside li { font-size: 15px; margin-block: 6px }
+u { font-weight: 600; text-decoration: none }
+summary { cursor: pointer; font-weight: 550; color: var(--accent); padding: 8px 0 }
+.paper details { font-size: 14px }
+.paper summary { padding: 0 }
+.job { display: grid; grid-template-columns: 46px auto; gap: 18px; margin-bottom: 26px }
+.job img { width: 100% }
+.job p { margin: 6px 0 }
+small { color: var(--accent); font-size: 14px }
+ul { padding: 0; list-style: none; margin: 16px 0 32px }
+label, footer { justify-content: space-between }
+meter { width: 60%; accent-color: var(--accent) }
+meter::-webkit-meter-optimum-value { background: var(--accent) }
+footer { padding: 25px 0; border-top: 1px solid var(--line); font-size: 14px }
+.archive { padding: 48px 0 }
+.archive h1 { font: 400 clamp(32px, 5vw, 42px)/1.15 var(--display); letter-spacing: -.035em; margin: 16px 0 22px }
+.archive h2 { font-size: 24px; margin-bottom: 16px }
+.archive section + section { margin-top: 0 }
+.archive section { margin-bottom: 40px }
+.filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px }
+.filters button {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--accent);
+  font: 550 14px/1.4 system-ui;
+  padding: 8px 14px;
+  border-radius: 24px;
+  cursor: pointer;
+}
+.filters button:hover { background: #e3f3ef }
+.filters button[aria-pressed="true"] { color: white; background: var(--accent); border-color: var(--accent) }
+.archive li + li { margin-top: 16px; padding-top: 16px }
+.archive li p { margin: 0 }
+.archive b { display: block }
+.archive a { font-weight: 600 }
+@media(max-width: 970px) {
+  .bar,nav { gap: 17px }
+  .bar img { width: 130px }
+  .intro { font-size: 16px }
+  .hero { background-size: 55% 100%, cover }
+  .portrait { width: 94% }
+  .columns { grid-template-columns: 1.4fr 1fr; gap: 5% }
+  h2 { font-size: 28px }
+}
+@media(max-width: 760px) {
+  .archive { padding-block: 26px }
+  .filters button { font-size: 13px; padding: 8px 10px }
+  .bar { height: auto; flex-wrap: wrap; justify-content: space-between; padding: 16px 0; font-size: 14px }
+  nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; font-size: clamp(12px,3.45vw,15px) }
+  .contact { padding: 6px 13px }
+  .intro { display: flex; flex-direction: column-reverse; padding-block: 30px 36px; gap: 24px }
+  .hero { background-position: center top; background-size: 100% 230px, cover }
+  .portrait { width: 170px; border-width: 5px }
+  .role { font-size: 11px; letter-spacing: .08em }
+  .role::before { display: none }
+  .intro h1 { margin: 14px 0 18px }
+  .intro h1 img { width: min(90%, 325px) }
+  .home-bar { flex-wrap: nowrap; gap: 12px }
+  .home-bar nav { order: 0 }
+  .home-bar .contact { padding: 9px }
+  .home-bar .contact span { display: none }
+  .social { gap: 8px 16px; margin-top: 18px; font-size: 14px }
+  .columns { display: block; padding-block: 36px }
+  aside { margin-top: 48px }
+  h2 { font-size: min(6.7vw,30px) }
+  h2 a { font-size: 13px }
+  .paper h3, .archive b { font-size: 16px }
+}
+.archive li a { white-space: nowrap }
