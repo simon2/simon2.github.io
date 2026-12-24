@@ -45,7 +45,11 @@ h3 { font-size: 18px; line-height: 1.4; margin: 0 0 5px; letter-spacing: -.02em 
 .paper h3, .archive b { font-size: 17px }
 .paper h3 a { display: flex; gap: 20px; color: inherit }
 .paper h3 a::after { content: "↗"; color: var(--accent); margin-left: auto; font-weight: 400 }
-.paper p, .job, aside li { font-size: 15px; margin-block: 6px }
+.paper p, .job, aside li { font-size: 15px }
+.paper p, .job { margin-block: 6px }
+aside li + li { margin-top: 12px; padding-top: 12px }
+#activities h2 { margin-bottom: 8px }
+#activities ul { margin: 4px 0 16px }
 u { font-weight: 600; text-decoration: none }
 summary { cursor: pointer; font-weight: 550; color: var(--accent); padding: 8px 0 }
 .paper details { font-size: 14px }
