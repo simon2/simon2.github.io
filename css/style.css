@@ -40,11 +40,12 @@ h2 { justify-content: space-between; border-bottom: 1px solid var(--line); paddi
 h2 a { font: 600 15px system-ui; letter-spacing: normal; white-space: nowrap }
 h3 { font-size: 18px; line-height: 1.4; margin: 0 0 5px; letter-spacing: -.02em }
 .paper + .paper, li + li { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 22px }
-.meta { font-size: 14px; font-weight: 550 }
-.meta span, #skills span, .archive span { display: inline-block; background: #e3f3ef; color: var(--accent); border-radius: 5px; padding: 2px 9px; margin: 0 6px 8px 0; font-size: 13px; font-weight: 650 }
+.tag, #skills span, .archive span { display: inline-block; background: #e3f3ef; color: var(--accent); border-radius: 5px; padding: 2px 9px; margin: 0 6px 8px 0; font-size: 13px; font-weight: 650 }
 .paper h3, .archive b { font-size: 17px }
-.paper h3 a { display: flex; gap: 20px; color: inherit }
-.paper h3 a::after { content: "↗"; color: var(--accent); margin-left: auto; font-weight: 400 }
+.paper .tag { margin-bottom: 0; line-height: 1.5; letter-spacing: normal; white-space: nowrap }
+#papers h3 { position: relative; padding-right: 34px }
+.paper h3 a { color: inherit }
+.paper h3 a::after { content: "↗"; position: absolute; top: 0; right: 0; color: var(--accent); font-weight: 400 }
 .paper p, .job, aside li { font-size: 15px }
 .paper p, .job { margin-block: 6px }
 aside li + li { margin-top: 12px; padding-top: 12px }
