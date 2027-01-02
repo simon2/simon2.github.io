@@ -29,6 +29,7 @@ nav a[aria-current] { color: var(--accent); box-shadow: 0 2px var(--accent) }
 .role { font: bold 13px/1.6 system-ui; letter-spacing: .13em; text-transform: uppercase; color: var(--accent) }
 .role::before { content: ""; display: inline-block; width: 28px; height: 2px; background: currentColor; vertical-align: middle; margin-right: 13px }
 h1,h2,h3,strong,b,u { color: var(--ink) }
+.intro p { text-wrap: pretty }
 .intro h1 { margin: 18px 0 22px }
 .intro h1 img { display: block; width: min(100%, 395px) }
 p { margin: 10px 0 }
